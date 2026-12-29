@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-19)
+## Unreleased (2026-12-29)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`950cf12`](https://github.com/stdlib-js/stdlib/commit/950cf128242aa6c59b192cde756b9499f314f088) - **refactor:** use `constants/float64/nan` in `stats/base/dists/binomial/pmf` [(#18009)](https://github.com/stdlib-js/stdlib/pull/18009) _(by Raj Prakash)_
 -   [`570a9ef`](https://github.com/stdlib-js/stdlib/commit/570a9ef4e872e07b37c0e95aafb0cf2c340f327e) - **test:** migrate `stats/base/dists/binomial/pmf` to ULP-based assertions [(#14914)](https://github.com/stdlib-js/stdlib/pull/14914) _(by Aryan kumar)_
 -   [`0204d5b`](https://github.com/stdlib-js/stdlib/commit/0204d5b64b628abb922b32e83dfa5d4919b2a4b1) - **chore:** update keywords [(#11902)](https://github.com/stdlib-js/stdlib/pull/11902) _(by Philipp Burckhardt)_
 -   [`675c404`](https://github.com/stdlib-js/stdlib/commit/675c404341e210a6ff4d37477bbc3f79e927fd8d) - **bench:** refactor to use string interpolation in `stats/base/dists/binomial` [(#10176)](https://github.com/stdlib-js/stdlib/pull/10176) _(by Vishal Gaikwad)_
@@ -26,10 +27,11 @@
 
 ### Contributors
 
-A total of 3 people contributed to this release. Thank you to the following contributors:
+A total of 4 people contributed to this release. Thank you to the following contributors:
 
 -   Aryan kumar
 -   Philipp Burckhardt
+-   Raj Prakash
 -   Vishal Gaikwad
 
 </section>
